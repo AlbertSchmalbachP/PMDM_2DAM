@@ -8,34 +8,28 @@
         android:id="@+id/etTitulo"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Título"
+        android:hint="Título de película"
         android:inputType="textCapSentences" />
 
     <EditText
-        android:id="@+id/etGenero"
+        android:id="@+id/etAnio"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Género"
-        android:inputType="textCapSentences" />
+        android:hint="Año"
+        android:inputType="number" />
 
     <EditText
-        android:id="@+id/etMinutos"
+        android:id="@+id/etDuracion"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Minutos"
+        android:hint="Duración en minutos"
         android:inputType="number" />
 
     <Button
         android:id="@+id/btnAgregar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Añadir" />
-
-    <Button
-        android:id="@+id/btnFiltrar"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Ver cortos" />
+        android:text="Añadir película" />
 
     <TextView
         android:id="@+id/tvResumen"
@@ -44,8 +38,8 @@
         android:text="Resumen"
         android:textSize="16sp" />
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rvPeliculas"
+    <ListView
+        android:id="@+id/lvPeliculas"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1" />
